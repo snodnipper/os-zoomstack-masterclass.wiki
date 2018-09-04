@@ -62,7 +62,7 @@
       ]
     },
     "text-size": 14,
-    "text-max-width": 10
+    "text-max-width": 20
   }
 }
 ```
