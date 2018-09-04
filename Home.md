@@ -66,3 +66,33 @@
   }
 }
 ```
+
+```javascript
+{
+  "id": "buildings-glow",
+  "type": "line",
+  "source": "composite",
+  "source-layer": "buildings",
+  "minzoom": 13,
+  "layout": {
+    "line-cap": "round",
+    "line-join": "round"
+  },
+  "paint": {
+    "line-color": "rgba(10, 211, 236, 0.6)",
+    "line-width": 0.8,
+    "line-opacity": {
+      "stops": [
+        [
+          13,
+          0
+        ],
+        [
+          16,
+          1
+        ]
+      ]
+    }
+  }
+}
+```
