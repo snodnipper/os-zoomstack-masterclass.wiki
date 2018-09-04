@@ -71,9 +71,11 @@ You should now see the Brewdog locations appear on your map, along with their na
 ### Customise the style ###
 OS Open Zoomstack is fully customisable. We're going to add a hint of the Brewdog brand...
 
-15. Duplicate the 'buildings' by clicking on the duplicate icon next to the layer name.
-16. Rename the new layer to 'buildings-glow'.
-17. Scroll down to the bottom of the layer style panel and copy the following code into the JSON editor:
+15. Change the 'sea' colour to #224952
+16. Do the same for the 'surfacewater' layer
+17. Duplicate the 'buildings' by clicking on the duplicate icon next to the layer name.
+18. Rename the new layer to 'buildings-glow'.
+19. Scroll down to the bottom of the layer style panel and copy the following code into the JSON editor:
 
 ```javascript
 {
@@ -109,8 +111,8 @@ When you zoom into your map, you will see that the buildings have a neon glow.
 
 ### Export the style ###
 
-18. Click 'Export'
-19. Click 'Download'
-20. Find the new file and rename it to 'brewdog.json'
+20. Click 'Export'
+21. Click 'Download'
+22. Find the new file and rename it to 'brewdog.json'
 
 ### 
